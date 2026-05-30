@@ -1,0 +1,16 @@
+.nav-user {
+    margin-left: 10px;
+    color: var(--color-text-muted);
+}
+
+.btn-salir {
+    background: #e95858;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-salir:hover {
+    background: #dc2626;
+}
